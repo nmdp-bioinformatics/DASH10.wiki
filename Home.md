@@ -1,4 +1,6 @@
-Welcome to the DASH10 wiki!
+
+![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh2.png)
+# Welcome to the DASH10 wiki!
 
 ### Goals
 These are the broad goals circulated previously. We encourage you to add specific goals/tasks, maybe even breaking it down into milestones. 
@@ -17,5 +19,3 @@ These are the broad goals circulated previously. We encourage you to add specifi
 WebEx Room 1 (details to be added when they are active) (slack channel #room1)
 
 WebEx Room 2 (details to be added when they are active) (slack channel #room2)
-
-![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh2.png)
