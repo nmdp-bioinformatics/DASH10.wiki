@@ -12,7 +12,9 @@ These are the broad goals circulated previously. We encourage you to add specifi
 
 ### Milestones
 
-
+***
+### Comments/Questions/Advice
+* if you have anything to say, you could add it here. Otherwise use the dash10 channel on slack
 
 ***
 
