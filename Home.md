@@ -20,4 +20,4 @@ These are the broad goals circulated previously. We encourage you to add specifi
 
 ***
 
-Details of ways to collaborate and share ideas can be found at 
+Details of suggested ways to collaborate and share ideas can be found at https://github.com/nmdp-bioinformatics/DASH10/wiki/Virtual-DaSH-Tools
