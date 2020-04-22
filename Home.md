@@ -20,6 +20,4 @@ These are the broad goals circulated previously. We encourage you to add specifi
 
 ***
 
-WebEx Room 1 (details to be added when they are active) (slack channel #room1)
-
-WebEx Room 2 (details to be added when they are active) (slack channel #room2)
+Details of ways to collaborate and share ideas can be found at 
