@@ -4,6 +4,11 @@
 * schema diagram: http://schemas.nmdp.org/images/HMLGraph-1.0.1.gif
 
 ***
+## NMDP HML Gateway Rules
+* [Rules for submitting NMDP Form 22/117](https://github.com/nmdp-bioinformatics/DASH10/blob/master/hml-validation/NMDP_HML_Gateway_Programmatic_Validation_20200409.pdf)
+* [Rules for for submitting CIBMTR Form 2005 via NMDP HML Gateway](https://github.com/nmdp-bioinformatics/DASH10/blob/master/hml-validation/HML-CIBMTR2005-20200409.pdf)
+
+***
 
 ## NMDP HML Validation Portal
 portal to validation tools such as the NMDP HML validation, MIRING validation, GL String sanity check, etc
