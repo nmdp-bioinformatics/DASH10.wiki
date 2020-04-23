@@ -11,8 +11,8 @@ These are the broad goals circulated previously. We encourage you to add specifi
 
 * Development and defining a [HAML specification](https://github.com/nmdp-bioinformatics/DASH10/wiki/HAML) for the workshop
 
+* To test MIDNIGHT with some 'real' sequence data to see if we've gotten everything right.
 
-### Milestones
 
 ***
 ### Comments/Questions/Advice
