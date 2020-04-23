@@ -13,6 +13,8 @@ These are the broad goals circulated previously. We encourage you to add specifi
 
 * To test MIDNIGHT with some 'real' sequence data to see if we've gotten everything right.
 
+* For the HML Validation Portal there are some issues and features listed in the ReadMe at https://github.com/nmdp-bioinformatics/hml-validation-portal.
+
 
 ***
 ### Comments/Questions/Advice
