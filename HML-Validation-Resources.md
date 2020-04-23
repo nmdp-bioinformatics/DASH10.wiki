@@ -16,7 +16,7 @@ portal to validation tools such as the NMDP HML validation, MIRING validation, G
 
 ***
 
-## IHIWS github 
+## IHIWS projects 
 code: https://github.com/IHIW
 
 * IHIWS Managment (including HML validation)
