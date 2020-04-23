@@ -20,10 +20,6 @@ portal to validation tools such as the NMDP HML validation, MIRING validation, G
 code: https://github.com/IHIW
 
 * IHIWS Managment (including HML validation)
-
-
-***
-
   * code: https://github.com/IHIW/IHIW_Management
 
 ***
