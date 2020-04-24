@@ -27,7 +27,7 @@ code: https://github.com/IHIW
 ## Miring Validator
 * code: https://github.com/nmdp-bioinformatics/miring-validator
 * endpoint: [http://miring.b12x.org/](http://miring.b12x.org/)
-
+* presenation: [20160925_MIRING_HML_Validator_ASHI2016.pdf](https://github.com/nmdp-bioinformatics/DASH10/blob/master/hml-validation/20160925_MIRING_HML_Validator_ASHI2016.pdf)
 ***
 
 ## py-ard
