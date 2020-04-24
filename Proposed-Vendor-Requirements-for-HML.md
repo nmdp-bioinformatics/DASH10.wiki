@@ -31,6 +31,7 @@ We need to provide some guidelines for how vendors should provide reference sequ
           * Perhaps easier for reporting
      * Or the “closest allele" as a reference
           * Perhaps this is more relevant in the clinic
+          * Ideally,  "variants" are reported against confirmed genotypes in glstring. This is what clinical labs are looking for. We would like to know where the variants are in the closest alleles. If the clinical techs find different variants in HML report, this will create a problem.
 
 * How easy is it to translate back to IMGT/HLA for vendors?
      * Vendors often use internal databases with their own references.
