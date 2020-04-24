@@ -42,3 +42,7 @@ This module does validation, conversion to glstring and HLA resolution "normaliz
 * code: https://github.com/nmdp-bioinformatics/pyglstring
 
 Contains a python package with a module for handling GL Strings, and another for carrying out sanity checks on the string.
+
+***
+### Other documentation
+* [Sequence coordinates and variants in HML (pdf)](https://github.com/nmdp-bioinformatics/DASH10/blob/master/hml-validation/20160925_SequenceCoordinates_ASHI2016.pdf)
