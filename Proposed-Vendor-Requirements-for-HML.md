@@ -28,9 +28,9 @@ We need to provide some guidelines for how vendors should provide reference sequ
    
 * Is this clinically Relevant for reporting novel allele? 
      * Is it more relevant to use a full-length common allele as a reference
-            * (Perhaps easier for reporting)
+          * Perhaps easier for reporting
      * Or the “closest allele" as a reference
-            * Perhaps this is more relevant in the clinic
+          * Perhaps this is more relevant in the clinic
 
 * How easy is it to translate back to IMGT/HLA for vendors?
      * Vendors often use internal databases with their own references.
