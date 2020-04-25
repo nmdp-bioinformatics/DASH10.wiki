@@ -2,6 +2,10 @@
 ![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh2.png)
 # Welcome to the DASH10 wiki!
 
+# Thank you everyone for attending and working on a wide range of issues.
+
+### It was a lot of fun to meet up with you all.
+
 ### Goals
 These are the broad goals circulated previously. We encourage you to add specific goals/tasks, maybe even breaking it down into milestones. 
 
